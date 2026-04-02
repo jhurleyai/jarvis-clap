@@ -1,0 +1,22 @@
+{
+  "name": "jarvis-clap",
+  "version": "1.0.0",
+  "description": "Double clap to activate JARVIS — plays a welcome sound and opens Terminal",
+  "bin": {
+    "jarvis": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "sounds/"
+  ],
+  "scripts": {
+    "start": "node bin/cli.js"
+  },
+  "keywords": ["jarvis", "clap", "detection", "soundboard", "terminal", "macos"],
+  "license": "MIT",
+  "os": ["darwin"],
+  "engines": {
+    "node": ">=16"
+  }
+}
